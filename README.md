@@ -94,7 +94,7 @@ This script transforms a fresh or bloated Windows 11 installation into a **high-
 
 ## ❤️ Credits
 
-Created by **Tripartitus**  
+Created by **Cabelotus**  
 Official Gaming Channel: **TripartitusGaming**
 
 ---
