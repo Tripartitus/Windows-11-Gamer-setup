@@ -60,7 +60,7 @@ This script transforms a fresh or bloated Windows 11 installation into a **high-
 
 ## 🚀 Quick Start (Recommended)
 
-1. Download the latest version from the [Releases](https://github.com/Tripartitus/Windows11-Gamer-Setup/releases) page
+1. Download the latest version from the [Releases](https://github.com/Tripartitus/Windows-11-Gamer-setup/releases) page
 2. Double-click **`Win11GS.exe`**
 3. Accept the UAC prompt
 4. **Select the phases** you want to run (all recommended for fresh setups)
