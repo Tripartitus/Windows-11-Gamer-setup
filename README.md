@@ -96,6 +96,8 @@ This script transforms a fresh or bloated Windows 11 installation into a **high-
 
 Created by **Cabelotus**
 
+Support the work: https://buymeacoffee.com/cabelotus
+
 ---
 
 **Star this repo if it helped you!** ⭐
