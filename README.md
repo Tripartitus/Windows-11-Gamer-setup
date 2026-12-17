@@ -13,7 +13,6 @@ One script. Zero hassle. Maximum performance.
 ---
 <a href="https://cdn.corenexis.com/files/c/2946456720.png"><img src="https://cdn.corenexis.com/files/c/2946456720.png" alt="2946456720" border="0"></a>
 ## ✨ What It Does
-
 This script transforms a fresh or bloated Windows 11 installation into a **high-performance gaming machine** with a single click — now featuring a beautiful, interactive GUI!
 
 ### Key Features
@@ -60,7 +59,7 @@ This script transforms a fresh or bloated Windows 11 installation into a **high-
 
 ## 🚀 Quick Start (Recommended)
 
-1. Download the latest version from the [Releases](https://github.com/Tripartitus/Windows-11-Gamer-setup/releases) page
+1. Download the latest version from the [Releases](https://github.com/cabelotus/Windows-11-Gamer-setup/releases) page
 2. Double-click **`Win11GS.exe`**
 3. Accept the UAC prompt
 4. **Select the phases** you want to run (all recommended for fresh setups)
@@ -103,6 +102,5 @@ Support the work: https://buymeacoffee.com/cabelotus
 **Star this repo if it helped you!** ⭐
 
 *Questions, feature requests, or bug reports? Open an issue on GitHub — feedback is always welcome!*
-
 **Ready to supercharge your Windows 11 gaming rig?**  
 Download • Launch • Select • Optimize • Game! 🎮
